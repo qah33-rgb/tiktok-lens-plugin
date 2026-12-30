@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "tiktok-lens": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--with",
+        "curl_cffi",
+        "--with",
+        "playwright",
+        "python",
+        "${PLUGIN_ROOT}/src/mcp_server.py"
+      ]
+    }
+  }
+}

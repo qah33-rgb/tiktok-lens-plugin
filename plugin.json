@@ -1,0 +1,11 @@
+{
+  "name": "tiktok-lens",
+  "displayName": "TikTok Lens",
+  "version": "0.1.0",
+  "description": "100% free, zero-API-key, read-only TikTok plugin for viewing video metadata, WebVTT speech transcripts, visual frames, profiles, trending feeds, hashtags, and video search without logging into your personal account.",
+  "author": {
+    "name": "qah33-rgb",
+    "url": "https://github.com/qah33-rgb"
+  },
+  "repository": "https://github.com/qah33-rgb/tiktok-lens-plugin"
+}
